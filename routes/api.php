@@ -1,9 +1,12 @@
 <?php
 
+use App\Http\Controllers\SisAutController;
 use App\Models\Laboratorio;
 use App\Models\Reserva;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
+
+Route::post('/usuarios/signin', [SisAutController::class, 'signin']);
 
 /*
 |--------------------------------------------------------------------------
